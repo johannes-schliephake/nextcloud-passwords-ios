@@ -1,1 +1,3 @@
-
+NSCameraUsageDescription = "QR Kodu Tara";
+NSFaceIDUsageDescription = "Uygulamanın Kilidini Aç";
+NSPhotoLibraryAddUsageDescription = "QR Kodunu Paylaş";
