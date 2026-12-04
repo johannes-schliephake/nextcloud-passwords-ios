@@ -1,1 +1,4 @@
-
+NSCameraUsageDescription = "QR Kodu Tara";
+NSFaceIDUsageDescription = "Uygulamanın Kilidini Aç";
+NSPhotoLibraryAddUsageDescription = "QR Kodunu Paylaş";
+"CFBundleDisplayName" = "Tek Kullanımlık Parolayı Ekle";
