@@ -32,6 +32,7 @@ You can install beta builds by joining the [TestFlight](https://testflight.apple
 - Italian: [Luca](https://hosted.weblate.org/user/Pigro)
 - Estonian: [Priit Jõerüüt](https://hosted.weblate.org/user/jrthwlate)
 - Korean: [Iranto](https://github.com/laboranto)
+- Turkish: [Hakan Yilmaz](https://github.com/HakanYilmazzz)
 
 Everybody is welcome to contribute translations via [Weblate](https://hosted.weblate.org/engage/nextcloud-passwords-ios)!
 

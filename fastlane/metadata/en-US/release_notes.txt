@@ -1,2 +1,1 @@
-• iPhone Duo compatibility
-• Bugfixes and optimizations
+• Turkish translation (Thanks Hakan Yilmaz!)
