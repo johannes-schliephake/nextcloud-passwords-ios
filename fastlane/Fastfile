@@ -55,7 +55,7 @@ lane :bump_version_numbers do |parameters|
     increment_version_number_in_xcodeproj(bump_type: parameters[:bump_type], omit_zero_patch_version: true, target: "Passwords")
     increment_version_number_in_xcodeproj(bump_type: parameters[:bump_type], omit_zero_patch_version: true, target: "Provider")
     increment_version_number_in_xcodeproj(bump_type: parameters[:bump_type], omit_zero_patch_version: true, target: "Extension")
-    commit_version_bump(message: "Bump version numbers")
+    commit_version_bump(message: "Bump version numbers", xcodeproj: "Passwords.xcodeproj")
 end
 
 desc("Downloads certificates and provisioning profiles, bumps build numbers, archives the app, uploads the binary to TestFlight, distributes to public beta and commits the build bump.")
@@ -97,7 +97,7 @@ lane :build_and_upload do
         }
     }
     upload_to_testflight(localized_app_info: localized_app_info, localized_build_info: localized_build_info, distribute_external: true, groups: ["Public Beta"])
-    commit_version_bump(message: "Bump build numbers")
+    commit_version_bump(message: "Bump build numbers", xcodeproj: "Passwords.xcodeproj")
 end
 
 desc("Uploads all metadata to the App Store and promotes the latest TestFlight build.")
