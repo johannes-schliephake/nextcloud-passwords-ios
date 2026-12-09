@@ -165,7 +165,7 @@ extension SelectFolderPage {
             HStack {
                 Image(systemName: "folder")
                     .resizable()
-                    .aspectRatio(contentMode: .fit)
+                    .scaledToFit()
                     .frame(width: 40, height: 40)
                     .foregroundColor(Color.accentColor)
                 Spacer(minLength: 12)

@@ -952,7 +952,7 @@ extension EntriesPage {
         private func folderImage() -> some View {
             Image(systemName: "folder")
                 .resizable()
-                .aspectRatio(contentMode: .fit)
+                .scaledToFit()
                 .frame(width: 40, height: 40)
                 .foregroundColor(Color.accentColor)
         }
@@ -1520,7 +1520,7 @@ extension EntriesPage {
                 ZStack(alignment: .topTrailing) {
                     Image(systemName: "tag.fill")
                         .resizable()
-                        .aspectRatio(contentMode: .fit)
+                        .scaledToFit()
                     Circle() /// Use a circle to hide the dot of the tag symbol because it is off center compared to the unfilled variant
                         .frame(width: 20, height: 20)
                         .padding(2)
@@ -1529,7 +1529,7 @@ extension EntriesPage {
                 ZStack(alignment: .topTrailing) {
                     Image(systemName: "tag.fill")
                         .resizable()
-                        .aspectRatio(contentMode: .fit)
+                        .scaledToFit()
                     Circle()
                         .frame(width: 20, height: 20)
                         .padding(2)
@@ -1539,7 +1539,7 @@ extension EntriesPage {
                 .opacity(0.3)
                 Image(systemName: "tag")
                     .resizable()
-                    .aspectRatio(contentMode: .fit)
+                    .scaledToFit()
                     .foregroundColor(Color(hex: tag.color) ?? .primary)
             }
             .frame(width: 40, height: 40)
