@@ -50,3 +50,9 @@ Perform these steps to set up this project:
     - Delete the *In-App Purchase* entitlement from the "Passwords" target
     - Delete the *AutoFill Credential Provider* entitlement from the *Passwords* & *Provider* targets<br>
       **Some features of the app will be missing after deleting these entitlements.**
+- Add an App Store Connect API key to your Keychain to be able to use fastlane:
+  + Create a Team Key with the admin role in App Store Connect
+  + Download the `.p8` file
+  + Copy issuer and key ID
+  + Run `security add-generic-password -s "fastlane-asc-api-key" -a "<KEY_ID>" -j "<ISSUER_ID>" -w "$(base64 -i ~/Downloads/AuthKey_<KEY_ID>.p8)"` with your IDs and the path to the downloaded `.p8` to add it to your Keychain
+  + Delete the `.p8` file

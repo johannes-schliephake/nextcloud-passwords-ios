@@ -9,9 +9,10 @@ before_all do
     unless sh("git fetch --dry-run").empty?
         UI.user_error!("Git repository is not up to date")
     end
-    key_id = "8J3V43236G"
-    issuer_id = "60fe3d46-ab24-4915-98cb-289a720cf443"
-    key_content = sh("security find-generic-password -s \"fastlane-asc-api-key\" -a \"#{key_id}\" -w", log: false).strip
+    key_metadata =  sh("security find-generic-password -s \"fastlane-asc-api-key\"", log: false)
+    key_id = key_metadata[/"acct"<blob>="([^"]+)"/, 1]
+    issuer_id = key_metadata[/"icmt"<blob>="([^"]+)"/, 1]
+    key_content = sh("security find-generic-password -s \"fastlane-asc-api-key\" -w", log: false).strip
     app_store_connect_api_key(
         key_id: key_id,
         issuer_id: issuer_id,
